@@ -10,4 +10,4 @@ The goal isn't to build the deepest or most detailed hierarchy. It's to design a
 
 A good resource hierarchy makes relationships easy to understand without making resources unnecessarily difficult to access.
 
-api && api && api
+api && api && api && apiß
